@@ -18,6 +18,7 @@ arome/
 output/
 test_output/
 devtest/
+pmtiles_test/
 *.tiff
 *.mbtiles
 

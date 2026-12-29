@@ -89,7 +89,7 @@ jobs:
     - name: Run AROME data processing with incremental release
       run: |
         cd scripts
-        python run_in_github.py --output-dir $GITHUB_WORKSPACE/output --parallel 1 --min-zoom 4 --max-zoom 8 --forecast-days 0 1 --log-level INFO --release-tag arome-${{ steps.date.outputs.date }}
+        python run_in_github.py --output-dir $GITHUB_WORKSPACE/output --parallel 1 --min-zoom 4 --max-zoom 8 --forecast-days 0 --log-level INFO --release-tag arome-${{ steps.date.outputs.date }}
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       
